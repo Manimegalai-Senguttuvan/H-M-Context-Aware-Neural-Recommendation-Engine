@@ -47,8 +47,8 @@ venv.bak/
 # H&M project data
 data/*
 !data/.gitkeep
-raw/
-processed/
+!data/raw/
+!data/processed/
 *.parquet
 *.h5
 *.zip
@@ -72,9 +72,20 @@ data/raw/*
 !data/raw/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+!data/processed/articles.csv
+!data/processed/customers.csv
+!data/processed/validation_interactions.csv
 
 # Model checkpoints and generated artifacts
-models/
+models/*
+!models/.gitkeep
+!models/user_vocabularies/
+!models/user_vocabularies/**
+!models/ann_index.npz
+!models/two_tower.weights.h5
+!models/serving_vocabularies/
+!models/serving_vocabularies/article_id_vocabulary.json
+!models/serving_vocabularies/customer_id_vocabulary.json
 saved_model/
 runs/
 tensorboard_logs/
